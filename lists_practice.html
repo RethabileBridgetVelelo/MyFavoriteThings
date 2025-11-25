@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rylan's Favorite Things</title>
+    <style>
+        /* ---------- General Styles ---------- */
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #9e087b, #f9d423); /* pink-orange-yellow vibe */
+            color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 2.5rem;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+        }
+        section {
+            margin: 2rem auto;
+            width: 90%;
+            max-width: 800px;
+            background: rgba(0,0,0,0.2);
+            padding: 1.5rem;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+        h2 {
+            margin-bottom: 1rem;
+            color: #fff;
+            font-size: 1.5rem;
+            text-decoration: underline wavy #fff 2px;
+        }
+
+        /* ---------- Lists Styling ---------- */
+        ul, ol {
+            padding-left: 1.5rem;
+            line-height: 1.8;
+        }
+
+        li {
+            background: rgba(255,255,255,0.1);
+            margin: 0.5rem 0;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            transition: transform 0.3s, background 0.3s;
+            cursor: default;
+        }
+
+        li:hover {
+            background: rgba(255,255,255,0.3);
+            transform: scale(1.05);
+        }
+
+        /* ---------- Unique touches ---------- */
+        li::before {
+            content: "💖 ";
+            margin-right: 0.3rem;
+        }
+
+        ol li::before {
+            content: counter(li) ". "; /* automatic numbering */
+            counter-increment: li;
+        }
+
+        ol {
+            counter-reset: li;
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1>Rethabile's Favorite Things 🌟</h1>
+
+    <!-- Favorite Foods -->
+    <section>
+        <h2>My Favorite Foods</h2>
+        <ul>
+            <li>Pizza </li>
+            <li>Chips</li>
+            <li>Shawarma </li>
+            <li>Ice Cream </li>
+            <li>Burgers </li>
+        </ul>
+    </section>
+
+    <!-- Today's To-Dos -->
+    <section>
+        <h2>Today's To-Dos</h2>
+        <ol>
+            <li>Wake up early </li>
+            <li>Study HTML & CSS </li>
+            <li>Send job applications </li>
+            <li>Food Shack </li>
+            <li>Relax & watch anime</li>
+        </ol>
+    </section>
+
+    <!-- Places to Visit -->
+    <section>
+        <h2>Places I'd Like to Visit</h2>
+        <ul>
+            <li>Japan 🇯🇵</li>
+            <li>Paris 🇫🇷</li>
+            <li>New York 🇺🇸</li>
+            <li>Bali </li>
+            <li>Egypt 🇪🇬</li>
+        </ul>
+    </section>
+
+    <!-- Top 5 Movies -->
+    <section>
+        <h2>Top 5 Movies</h2>
+        <ol>
+            <li>M3gan </li>
+            <li>Anabelle </li>
+            <li>Gunpowder Milkshake </li>
+            <li>Suicide Squad </li>
+            <li>Final Destination: Bloodlines </li>
+        </ol>
+    </section>
+
+</body>
+</html>
